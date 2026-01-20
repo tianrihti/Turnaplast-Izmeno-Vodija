@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/background_gradient">
+
+    <TextView
+        android:id="@+id/main_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="60dp"
+        android:layout_marginBottom="30dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/admin"
+        android:textColor="@android:color/black"
+        android:textSize="42sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintVertical_bias="0.1"/>
+
+    <Spinner
+        android:id="@+id/spinner_stroja"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/main_title"
+        app:layout_constraintHorizontal_bias="0.5"
+        android:padding="16dp"
+        android:textSize="18sp"/>
+
+    <EditText
+        android:id="@+id/edit_text_stroj"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Vpiši stroj"
+        android:layout_marginTop="24dp"
+        android:inputType="text"
+        android:padding="16dp"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/spinner_stroja"
+        app:layout_constraintHorizontal_bias="0.5"/>
+
+    <Spinner
+        android:id="@+id/spinner_podpis"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edit_text_stroj"
+        app:layout_constraintHorizontal_bias="0.5"
+        android:padding="16dp"
+        android:textSize="18sp"/>
+
+    <EditText
+        android:id="@+id/edit_text_podpis"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Vpiši podpis odgovornega"
+        android:layout_marginTop="24dp"
+        android:inputType="text"
+        android:padding="16dp"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/spinner_podpis"
+        app:layout_constraintHorizontal_bias="0.5"/>
+
+    <Spinner
+        android:id="@+id/spinner_vzrok"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/edit_text_podpis"
+        app:layout_constraintHorizontal_bias="0.5"
+        android:padding="16dp"
+        android:textSize="18sp"/>
+
+    <EditText
+        android:id="@+id/edit_text_vzrok"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:hint="Vpiši vzrok zastoja"
+        android:layout_marginTop="24dp"
+        android:inputType="text"
+        android:padding="16dp"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/spinner_vzrok"
+        app:layout_constraintHorizontal_bias="0.5"/>
+
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation_admin"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/nav_background"
+        app:menu="@menu/bottom_nav_admin"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:itemIconTint="@color/nav_item_color"
+        app:itemRippleColor="@color/nav_item_ripple_color"
+        app:itemTextColor="@color/nav_item_color"
+        tools:layout_editor_absoluteX="16dp"
+        app:labelVisibilityMode="labeled">
+
+
+    </com.google.android.material.bottomnavigation.BottomNavigationView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id= "@+id/text_vzrok_1_3"
+        android:title="@string/vzrok_1.3"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_1_4"
+        android:title="@string/vzrok_1.4"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_1"
+        android:title="@string/vzrok_2.1"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_2"
+        android:title="@string/vzrok_2.2"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_5"
+        android:title="@string/vzrok_2.5"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_6"
+        android:title="@string/vzrok_2.6"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_7"
+        android:title="@string/vzrok_2.7"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_9"
+        android:title="@string/vzrok_2.1"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_13"
+        android:title="@string/vzrok_2.9"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_14"
+        android:title="@string/vzrok_2.14"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_15"
+        android:title="@string/vzrok_2.15"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_16"
+        android:title="@string/vzrok_2.16"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_17"
+        android:title="@string/vzrok_2.17"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_18"
+        android:title="@string/vzrok_2.18"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_19"
+        android:title="@string/vzrok_2.19"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_20"
+        android:title="@string/vzrok_2.20"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_2_21"
+        android:title="@string/vzrok_2.21"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_3_1"
+        android:title="@string/vzrok_3.1"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_3_2"
+        android:title="@string/vzrok_3.2"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+
+    <item
+        android:id= "@+id/text_vzrok_3_4"
+        android:title="@string/vzrok_3.4"
+        android:textSize="16sp"
+        app:showAsAction="never" />
+</menu>
